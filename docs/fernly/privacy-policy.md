@@ -6,7 +6,7 @@ permalink: /fernly/privacy-policy/
 
 # Fernly privacy policy
 
-Effective 22 November 2026. Applies to the Fernly app for Android (package `app.fernly`).
+Effective 30 November 2026. Applies to the Fernly app for Android (package `app.fernly`).
 
 **Short version:** Fernly has no account, no analytics and no advertising, and it collects and shares no data. Your plants, photos and care log stay on your phone. If you buy Fernly Plus, Google Play handles the payment.
 
@@ -34,11 +34,11 @@ Photos come from the Android photo picker or the system camera. Fernly copies th
 
 ## Backup and moving to a new phone
 
-Fernly does not use Android's automatic cloud backup: your data is not uploaded. If you set up a new phone with Android's device-to-device transfer, your plants, care log and photos can move across with it, directly between the two phones. That is the only way your Fernly data leaves the phone.
+Fernly opts out of Android's automatic cloud backup for all of its data (database, photos and settings): your data is not uploaded. If you set up a new phone with Android's device-to-device transfer, your plants, care log and photos can move across with it, directly between the two phones. Device transfer and the share sheet (see Sharing) are the only ways your Fernly data leaves the phone.
 
 ## Sharing
 
-When you share a plant, Fernly hands its name and photo to the Android share sheet and you choose where it goes. Fernly does not send it anywhere itself. Photos are shared through a temporary read-only link to the app's private storage.
+When you share a plant, Fernly hands its name and photo to the Android share sheet and you choose where it goes. Fernly does not send it anywhere itself; once you pick an app, that app receives what you shared. Photos are shared through a temporary read-only link to the app's private storage.
 
 ## Purchases
 
