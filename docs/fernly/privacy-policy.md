@@ -8,33 +8,33 @@ permalink: /fernly/privacy-policy/
 
 Effective 30 November 2026. Applies to the Fernly app for Android (package `app.fernly`).
 
-**Short version:** Fernly has no account, no analytics and no advertising, and it collects and shares no data. Your plants, photos and care log stay on your phone. If you buy Fernly Plus, Google Play handles the payment.
+**Short version:** Fernly has no account or advertising. Your garden is stored on your phone. You can share it or transfer it to a new phone, and Android may mirror reminders to a paired device. Google Play handles Plus payments, purchase records and billing diagnostics.
 
 ## What Fernly stores, and where
 
-Everything you save in Fernly is stored only on your device: your plants (names, species, rooms, photos), their watering and care schedules, your care log and notes, growth photos, and your settings (reminder time, winter rhythm, display). There is no Fernly account, no sign-in and no Fernly server. We cannot see, read or recover your data.
+Fernly stores your garden on your device: your plants (names, species, rooms, photos), their watering and care schedules, your care log and notes, growth photos, and your settings (reminder time, winter rhythm, display). Fernly has no account, sign-in or server of its own. The app does not send us your data.
 
-To remove it, delete a plant in the app, clear the app's storage in Android settings, or uninstall Fernly.
+When you delete a plant and let Undo expire, Fernly removes its imported photos. If you force-stop Fernly during the Undo period, those files may remain on the device. Clearing Fernly's app storage or uninstalling the app removes residual local files, including any camera captures in the cache.
 
 ## What Fernly collects and shares
 
-Nothing. Fernly has no analytics, advertising, attribution or tracking, and nothing you enter in it is sent to us or to anyone else.
+Fernly does not track how you use the app for its own analytics, advertising or attribution. The Play Billing integration collects Plus purchase history to support your subscription, including the order ID and purchase token. Fernly does not share purchase data with third parties or send it to any server of ours.
 
 ## Network use
 
-Fernly's own code does not use the network, and its own manifest asks for no network permission. The only network traffic comes from the Google Play Billing library, which talks to Google Play for Fernly Plus prices and purchases (see Purchases).
+Fernly's own code does not use the network, and its own manifest asks for no network permission. The Google Play Billing library contacts Google Play to check for existing Plus purchases when Fernly opens or resumes, even if you use the free app. It also contacts Play to load prices and to process or restore Plus purchases. If the billing connection fails, the library may send Google information about the failure, along with your device model, Android version and network details. Google uses these diagnostics to understand and improve how billing works. We do not receive this information.
 
 ## Notifications
 
-Fernly can send one reminder a day, at the time you choose, listing the plants that need care. The reminder is scheduled and built on your phone; its text (plant names) never leaves it. Fernly asks for notification permission only when you choose to turn the reminder on, and it works without it: Today still shows what needs water.
+Fernly schedules and builds one daily reminder on your phone at the time you choose. Fernly does not send the reminder anywhere. If notification mirroring or bridging is enabled in Android, the system may show the reminder on a paired smartwatch or other device. The reminder includes the names of plants that need care and may include a photo of the first due plant that has one. Android manages mirroring. Fernly asks for notification permission only when you turn on the reminder. Today still shows what needs water without notifications.
 
 ## Photos
 
-Photos come from the Android photo picker or the system camera. Fernly copies the photo you choose into its own private storage. It does not ask for camera, photo library, storage or location permission, and it does not read your other photos.
+Photos come from the Android photo picker or the system camera. Fernly copies the photo you choose into its own private storage. When you take a photo with the system camera from Fernly, the original capture remains in Fernly's app cache after import alongside the imported copy in private storage. Android can clear the cache, and you can clear it in Android settings. Fernly does not ask for camera, photo library, storage or location permission, and it does not read your other photos.
 
 ## Backup and moving to a new phone
 
-Fernly opts out of Android's automatic cloud backup for all of its data (database, photos and settings): your data is not uploaded. If you set up a new phone with Android's device-to-device transfer, your plants, care log and photos can move across with it, directly between the two phones. Device transfer and the share sheet (see Sharing) are the only ways your Fernly data leaves the phone.
+Fernly opts out of Android's automatic cloud backup for all of its data (database, photos and settings): your data is not uploaded. If you set up a new phone with Android's device-to-device transfer, your plants, care log and photos can move across with it, directly between the two phones.
 
 ## Sharing
 
@@ -42,7 +42,7 @@ When you share a plant, Fernly hands its name and photo to the Android share she
 
 ## Purchases
 
-Fernly Plus is an optional subscription sold through Google Play Billing. Google handles payment, billing and renewal under its own terms and privacy policy. Fernly never sees your card or payment details. The Billing library tells Fernly whether the subscription is active, and Fernly keeps that status on your phone so Plus keeps working offline. You can manage or cancel the subscription in Google Play (Fernly's Settings has a shortcut and the steps). Clearing Fernly's storage or uninstalling removes the local copy; Google manages the Play purchase record.
+Fernly Plus is an optional subscription sold through Google Play Billing. Google Play handles payment, billing, renewal and the purchase record under its own terms and privacy policy. Fernly never sees your card or payment details. For a Plus purchase, Google Play Billing returns the order ID and purchase token to Fernly. Fernly passes the token back to the Billing SDK to acknowledge the purchase when needed. Fernly's private on-device cache keeps the order ID and purchase token alongside the verified subscription status so Plus works offline. Fernly never sends those identifiers to a server of ours. You can manage or cancel the subscription in Google Play (Fernly's Settings has a shortcut and the steps). Clearing Fernly's storage or uninstalling removes the local entitlement record.
 
 ## Crash reports
 
@@ -50,7 +50,7 @@ Fernly does not send crash reports and has no crash-reporting service of its own
 
 ## Children
 
-Fernly is for adults and is not designed for children. It does not knowingly collect personal information from anyone, including children.
+Fernly does not knowingly collect personal information from children.
 
 ## Changes
 
