@@ -8,7 +8,7 @@ permalink: /napwave/privacy-policy/
 
 Effective 30 November 2026. Applies to the Napwave app for Android (package `app.napwave`).
 
-**Short version:** Napwave has no account, analytics or advertising. Your mixes and settings stay on your phone. Google Play handles Napwave Plus payments, purchase records and billing diagnostics.
+**Short version:** Napwave has no account, analytics or advertising. Your mixes and settings stay on your phone. You can save your own copy as a file you choose. Google Play handles Napwave Plus payments, purchase records and billing diagnostics.
 
 ## What Napwave stores, and where
 
@@ -22,7 +22,7 @@ There is no Napwave account, no sign-in and no Napwave server. We cannot see, re
 
 ## What Napwave collects and shares
 
-Napwave does not track how you use the app for its own analytics, advertising or attribution, and it has no crash-reporting service. Its own code sends nothing about you to us or to anyone else, and your mixes and settings leave the phone only when you share a card or set up a new phone (see Sharing and Backup). The Play Billing integration collects Napwave Plus purchase history to support your subscription, including the order ID and purchase token. Napwave does not share purchase data with third parties or send it to any server of ours.
+Napwave does not track how you use the app for its own analytics, advertising or attribution, and it has no crash-reporting service. Its own code sends nothing about you to us or to anyone else, and your mixes and settings leave the phone only when you share a card, save a backup file or set up a new phone (see Sharing and Backup). The Play Billing integration collects Napwave Plus purchase history to support your subscription, including the order ID and purchase token. Napwave does not share purchase data with third parties or send it to any server of ours.
 
 ## Network use
 
@@ -34,11 +34,11 @@ Napwave's own code does not use the network. Sound plays fully offline. The Goog
 - **Foreground service for media playback**: so sound keeps playing with the screen off.
 - **Wake lock**: held only while sound is playing, so playback keeps its schedule with the screen off. Released when you pause or stop.
 
-Napwave does not use the microphone, location, contacts, photos, files or camera.
+Napwave does not use the microphone, location, contacts, photos or camera. Napwave requests no broad storage access and uses Android's file picker to access only the backup file you select.
 
 ## Backup and moving to a new phone
 
-Napwave does not use Android's automatic cloud backup: your mixes and settings are not uploaded. If you set up a new phone with Android's device-to-device transfer, your mixes and settings can move across with it, directly between the two phones. Apart from sharing a card, that is the only way they leave the phone. Your Plus record is not transferred; a new phone asks Google Play again.
+Napwave does not use Android's automatic cloud backup: your mixes and settings are not uploaded. In Settings, **Back up & restore** lets you save a file with your saved mixes (their names, creation dates, sounds and each sound's level), your fade-out length and your choice about the "Made with Napwave" line. The file holds no purchase data, no look and nothing else from the phone. You choose where it goes with Android's file picker, and Napwave writes directly to it without asking for storage permission. The service you choose may store the file online. Anyone with access to the file can read your mixes. To restore, select the file with the picker; it replaces your saved mixes and those settings. If you set up a new phone with Android's device-to-device transfer, only the database holding your mixes and settings can move across. The cached Plus record and any queued billing diagnostics stay behind. A new phone asks Google Play for your Plus status again.
 
 ## Sharing
 
