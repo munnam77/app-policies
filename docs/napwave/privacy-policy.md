@@ -6,10 +6,9 @@ permalink: /napwave/privacy-policy/
 
 # Napwave privacy policy
 
+Effective 30 November 2026. Applies to the Napwave app for Android (package `app.napwave`).
 
-Effective 22 November 2026. Applies to the Napwave app for Android (package `app.napwave`).
-
-**Short version:** Napwave has no account, analytics or advertising. It does not collect your data or share it. Your mixes and settings stay on your phone. If you buy Napwave Plus, Google Play handles the purchase and Napwave keeps a small record of it on your phone so Plus keeps working offline. Google's own Play Billing software, which Napwave includes, talks to Google (see Purchases).
+**Short version:** Napwave has no account, analytics or advertising. Your mixes and settings stay on your phone. Google Play handles Napwave Plus payments, purchase records and billing diagnostics.
 
 ## What Napwave stores, and where
 
@@ -23,7 +22,11 @@ There is no Napwave account, no sign-in and no Napwave server. We cannot see, re
 
 ## What Napwave collects and shares
 
-Nothing. Napwave has no analytics, advertising, tracking or crash-reporting service, and Napwave's own code sends no data about you to us or to anyone else. It works fully offline. The only network traffic comes from Google Play and Google's Play Billing library, described under Purchases.
+Napwave does not track how you use the app for its own analytics, advertising or attribution, and it has no crash-reporting service. Its own code sends nothing about you to us or to anyone else, and your mixes and settings leave the phone only when you share a card or set up a new phone (see Sharing and Backup). The Play Billing integration collects Napwave Plus purchase history to support your subscription, including the order ID and purchase token. Napwave does not share purchase data with third parties or send it to any server of ours.
+
+## Network use
+
+Napwave's own code does not use the network. Sound plays fully offline. The Google Play Billing library that Napwave includes contacts Google Play to check for existing Napwave Plus purchases when Napwave opens or resumes, even if you use the free app, and to load prices and to process or restore a purchase. If the billing connection fails, the library may send Google information about the failure, along with your device model, Android version and network details. Google uses these diagnostics to understand and improve how billing works. We do not receive this information. This is why the app carries the Android network permissions the library brings with it.
 
 ## Permissions
 
@@ -35,15 +38,15 @@ Napwave does not use the microphone, location, contacts, photos, files or camera
 
 ## Backup and moving to a new phone
 
-Napwave does not use Android's automatic cloud backup: your mixes and settings are not uploaded. If you set up a new phone with Android's device-to-device transfer, your mixes and settings can move across with it, directly between the two phones. That is the only way they leave the phone. Your Plus record is not transferred; a new phone asks Google Play again.
+Napwave does not use Android's automatic cloud backup: your mixes and settings are not uploaded. If you set up a new phone with Android's device-to-device transfer, your mixes and settings can move across with it, directly between the two phones. Apart from sharing a card, that is the only way they leave the phone. Your Plus record is not transferred; a new phone asks Google Play again.
 
 ## Sharing
 
-When you share a mix card, Napwave makes an image of the card and a link, and hands them to the Android share sheet; you choose where they go. Napwave does not send them anywhere itself. The card image is written to the app's private cache and is replaced by the next card. The link contains the sounds, their levels and the timer length of the mix, and nothing else.
+When you share a mix card, Napwave makes an image of the card and a link, and hands them to the Android share sheet; you choose where they go. Napwave does not send them anywhere itself. What you share goes to the app you pick, which receives the card image, the mix's name and the link; that app's own policy applies from then on. The card image is written to Napwave's private cache, which keeps the latest eight cards until Android or you clear it. The link contains the sounds, their levels and the timer length of the mix, and nothing else.
 
 ## Purchases
 
-Napwave Plus is an optional subscription sold through Google Play Billing. Google handles payment, billing and renewal under its own terms and privacy policy. Napwave never sees your card or payment details. Google Play tells Napwave whether the subscription is active, and Napwave keeps the purchase details Google Play provides (product, purchase token, purchase time and state) in a private file on your phone to keep Plus working offline. Napwave has no server and does not send those details anywhere. The Google Play Billing library that Napwave includes is Google software: it talks to Google Play and, like other Google Play services libraries, may send its own diagnostic and performance information to Google under Google's privacy policy. Napwave does not receive that information and does not control it. This is the reason the app declares the Android network permissions the library brings with it. You can manage or cancel the subscription in Google Play; Napwave's Settings has a shortcut. Clearing Napwave's storage or uninstalling removes the file on your phone; Google keeps its own purchase record under its policy.
+Napwave Plus is an optional subscription sold through Google Play Billing. Google Play handles payment, billing, renewal and the purchase record under its own terms and privacy policy. Napwave never sees your card or payment details. For a Plus purchase, Google Play Billing returns the product, order ID, purchase token, purchase time and state to Napwave. Napwave passes the token back to the Billing library to acknowledge the purchase when needed, and keeps those details in a private file on your phone so Plus keeps working offline. Napwave never sends them to a server of ours, and the file is not included in any backup or transfer: a new phone asks Google Play again. You can manage or cancel the subscription in Google Play; Napwave's Settings has a shortcut. Clearing Napwave's storage or uninstalling removes the file on your phone; Google keeps its own purchase record under its policy.
 
 ## Crash reports
 
@@ -51,7 +54,7 @@ Napwave does not send crash reports. Any crash information stays on your phone. 
 
 ## Children
 
-Napwave is for adults and is not designed for children. It does not knowingly collect personal information from anyone, including children.
+Napwave does not knowingly collect personal information from children.
 
 ## Not a medical device
 
