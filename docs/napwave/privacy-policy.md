@@ -38,11 +38,11 @@ Napwave does not use the microphone, location, contacts, photos, files or camera
 
 ## Backup and moving to a new phone
 
-Napwave does not use Android's automatic cloud backup: your mixes and settings are not uploaded. If you set up a new phone with Android's device-to-device transfer, your mixes and settings can move across with it, directly between the two phones. That is the only way they leave the phone. Your Plus record is not transferred; a new phone asks Google Play again.
+Napwave does not use Android's automatic cloud backup: your mixes and settings are not uploaded. If you set up a new phone with Android's device-to-device transfer, your mixes and settings can move across with it, directly between the two phones. Apart from sharing a card, that is the only way they leave the phone. Your Plus record is not transferred; a new phone asks Google Play again.
 
 ## Sharing
 
-When you share a mix card, Napwave makes an image of the card and a link, and hands them to the Android share sheet; you choose where they go. Napwave does not send them anywhere itself. The card image is written to the app's private cache and is replaced by the next card. The link contains the sounds, their levels and the timer length of the mix, and nothing else.
+When you share a mix card, Napwave makes an image of the card and a link, and hands them to the Android share sheet; you choose where they go. Napwave does not send them anywhere itself. What you share goes to the app you pick, which receives the card image, the mix's name and the link; that app's own policy applies from then on. The card image is written to Napwave's private cache, which keeps the latest eight cards until Android or you clear it. The link contains the sounds, their levels and the timer length of the mix, and nothing else.
 
 ## Purchases
 
@@ -54,7 +54,7 @@ Napwave does not send crash reports. Any crash information stays on your phone. 
 
 ## Children
 
-Napwave is for adults and is not designed for children. It does not knowingly collect personal information from anyone, including children.
+Napwave does not knowingly collect personal information from children.
 
 ## Not a medical device
 
