@@ -6,8 +6,6 @@ permalink: /fernly/privacy-policy/
 
 # Fernly privacy policy
 
-This file is the source for the [published privacy policy](https://munnam77.github.io/app-policies/fernly/privacy-policy/). The published copy lives at `docs/fernly/privacy-policy.md` in the shared `munnam77/app-policies` repository and is updated separately.
-
 Effective 30 November 2026. Applies to the Fernly app for Android (package `app.fernly`).
 
 **Short version:** Fernly has no account or advertising. Your garden is stored on your phone. You can share it or transfer it to a new phone, and Android may mirror reminders to a paired device. Google Play handles Plus payments, purchase records and billing diagnostics.
