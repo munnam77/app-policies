@@ -8,7 +8,7 @@ permalink: /fernly/privacy-policy/
 
 Effective 30 November 2026. Applies to the Fernly app for Android (package `app.fernly`).
 
-**Short version:** Fernly has no account or advertising. Your garden is stored on your phone. You can share it or transfer it to a new phone, and Android may mirror reminders to a paired device. Google Play handles Plus payments, purchase records and billing diagnostics.
+**Short version:** Fernly has no account or advertising. Your garden is stored on your phone. You can save your own copy as a file, share it or transfer it to a new phone, and Android may mirror reminders to a paired device. Google Play handles Plus payments, purchase records and billing diagnostics.
 
 ## What Fernly stores, and where
 
@@ -34,7 +34,7 @@ Photos come from the Android photo picker or the system camera. Fernly copies th
 
 ## Backup and moving to a new phone
 
-Fernly opts out of Android's automatic cloud backup for all of its data (database, photos and settings): your data is not uploaded. If you set up a new phone with Android's device-to-device transfer, your plants, care log and photos can move across with it, directly between the two phones.
+Fernly opts out of Android's automatic cloud backup for all of its data. In Settings, **Back up & restore** lets you save a file with your plants, rooms, schedules, care log, notes, available plant photos, and reminder and winter settings. Purchase data stays out of the file. You choose the destination with Android's file picker, and Fernly writes directly to it without asking for storage permission. The service you choose may store the file online. Anyone with access to the file can read your garden. To restore, select the file with the picker. If you set up a new phone with Android's device-to-device transfer, your plants, care log and photos can move directly between the two phones.
 
 ## Sharing
 
