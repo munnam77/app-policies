@@ -34,7 +34,7 @@ Napwave's own code does not use the network. Sound plays fully offline. The Goog
 - **Foreground service for media playback**: so sound keeps playing with the screen off.
 - **Wake lock**: held only while sound is playing, so playback keeps its schedule with the screen off. Released when you pause or stop.
 
-Napwave does not use the microphone, location, contacts, photos, files or camera.
+Napwave does not use the microphone, location, contacts, photos or camera. Napwave requests no broad storage access and uses Android's file picker to access only the backup file you select.
 
 ## Backup and moving to a new phone
 
