@@ -8,11 +8,11 @@ permalink: /slipbook/privacy-policy/
 
 Effective 2 December 2026. Applies to the Slipbook app for Android (package `app.slipbook`).
 
-**Short version:** Slipbook has no account, analytics or advertising. Your receipts and their photos stay on your phone. Text on a receipt is read on your phone. Slipbook collects nothing and shares nothing; the backup files and reports it makes go only where you send them. Google Play handles Slipbook Pro payments.
+**Short version:** Slipbook has no account, analytics or advertising. It reads receipt text on your phone and keeps receipts and photos there unless you choose to move or share them. Slipbook does not collect or share your receipt data. Google Play processes Pro purchases, and Slipbook passes the purchase token to Google Play to acknowledge a purchase (see [Purchases](#purchases)).
 
 ## What Slipbook stores, and where
 
-Everything Slipbook keeps is stored only on your device, in the app's private storage:
+Slipbook stores its app data in private storage on your device:
 
 - your saved receipts: the photo, the merchant, date, total, tax, currency, category and note you confirmed,
 - your categories, and the merchant names Slipbook remembers from your own receipts to suggest as you type,
@@ -20,11 +20,11 @@ Everything Slipbook keeps is stored only on your device, in the app's private st
 - your settings (the report footer, whether buttons take your wallpaper's colour), and
 - a small record of your Slipbook Pro subscription, if you have one (see Purchases).
 
-There is no Slipbook account, no sign-in and no Slipbook server. We cannot see, read or recover your data. To remove it, delete a receipt in the app, clear Slipbook's storage in Android settings, or uninstall Slipbook.
+There is no Slipbook account, no sign-in and no Slipbook server. We cannot see, read or recover your data. When you delete a receipt, Slipbook keeps its remembered merchant name for suggestions and includes that name in future backups. Clearing Slipbook's storage in Android settings or uninstalling Slipbook removes remembered merchant names from your device.
 
 ## What Slipbook collects and shares
 
-Slipbook collects no personal data and shares none. It has no analytics, advertising, attribution or crash-reporting service, and nothing about you or your receipts is sent to us or to anyone else. Your receipts leave your phone only when you choose to move them: you save a backup file, share a report, or set up a new phone (see below).
+Slipbook has no analytics, advertising, attribution or crash-reporting service. It does not collect or share your receipt data. Your receipts stay on your phone unless you save a backup file, share a report, or transfer them to a new phone. Google Play processes Pro purchases under its own terms and privacy policy. Slipbook uses Google Play Billing to pass the purchase token back to Google Play when acknowledging a purchase (see [Purchases](#purchases)).
 
 ## Camera and photos
 
@@ -36,15 +36,15 @@ Slipbook reads the printed text on a receipt photo on your phone, with a text-re
 
 ## Network use
 
-Slipbook's own code does not use the network, and its manifest asks for no network permission. Everything except Slipbook Pro purchases works with the phone offline. Google Play Billing, the library that handles Pro, talks to the Google Play app on your phone; see Purchases.
+Scanning, managing receipts and creating reports work offline. The Privacy policy link in Settings opens a web page that requires an internet connection. Buying Pro, restoring purchases and managing a subscription require a connection to Google Play. Slipbook asks for no internet permission and uses the Google Play app on your phone for billing (see [Purchases](#purchases)).
 
 ## Reports and sharing
 
-When you make a report, Slipbook builds a PDF (and, with Pro, a CSV) on your phone and puts it in the app's private cache. When you tap Share, Slipbook hands the file to Android's share sheet through a temporary read-only link, and you choose where it goes. Slipbook does not send it anywhere itself; once you pick an app, that app receives the file and its own policy applies. A report lists your receipts' merchants, dates, totals, categories and notes, with card numbers masked; with Pro you can add the receipt photos, which print as taken. Anyone you send a report to can read it. Android or you can clear the cache at any time.
+When you make a report, Slipbook builds a PDF (and, with Pro, a CSV) on your phone and puts it in the app's private cache. When you tap Share, Slipbook hands the file to Android's share sheet through a temporary read-only link, and you choose where it goes. Slipbook does not send it anywhere itself; once you pick an app, that app receives the file and its own policy applies. A report lists your receipts' merchants, dates, totals, categories and notes. With Pro you can add the receipt photos, which print as taken. Anyone you send a report to can read it. Android or you can clear the cache at any time.
 
 ## Backup and moving to a new phone
 
-Slipbook turns off Android's automatic cloud backup: your receipts and photos are not uploaded. Under **Settings → Back up and restore**, **Back up now** saves one ZIP file with your receipts, their photos, your categories, remembered merchants and report history. You choose where it goes in Android's file picker, and Slipbook writes directly to it without asking for storage permission. The service you pick may store the file online, and anyone with the file can read your receipts and see their photos. The file holds no purchase data and nothing else from the phone. To restore, choose a file with the picker; Slipbook checks it, shows what is inside and replaces the receipts on the phone only when you confirm.
+Slipbook turns off Android's automatic cloud backup: your receipts and photos are not uploaded. Under **Settings → Back up and restore**, **Back up now** saves one ZIP file with your receipts, their photos, your categories, remembered merchants and report history. You choose where it goes in Android's file picker, and Slipbook writes directly to it without asking for storage permission. The service you pick may store the file online, and anyone with the file can read your receipts and see their photos. The ZIP excludes app settings and purchase data. To restore, choose a file with the picker. Slipbook checks the backup and shows what is inside. When you confirm, it replaces the receipts, photos, categories, remembered merchants and report history on your phone with those in the backup.
 
 If you set up a new phone with Android's device-to-device transfer, your receipts and photos can come with you, straight from one phone to the other. Working files from a scan in progress and the subscription record stay behind; a new phone asks Google Play again.
 
